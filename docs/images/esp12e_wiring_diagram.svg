@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+  <rect width="100%" height="100%" fill="white"/>
+  <text x="60" y="65" font-size="42" font-weight="bold" font-family="Arial">ESP-12E / NodeMCU V3 - Button + WS2812 Wiring Diagram</text>
+  <text x="60" y="108" font-size="24" font-family="Arial" fill="#555">Pin plan used by firmware: BUTTON_PIN=14 (D5), LED_PIN=4 (D2)</text>
+  <rect x="150" y="200" width="520" height="680" rx="35" fill="#ebf5ff" stroke="#285a8c" stroke-width="4"/>
+  <text x="410" y="255" font-size="28" font-weight="bold" font-family="Arial" text-anchor="middle" fill="#143c64">NodeMCU V3</text>
+  <text x="410" y="290" font-size="28" font-weight="bold" font-family="Arial" text-anchor="middle" fill="#143c64">ESP-12E / ESP8266</text>
+  <rect x="335" y="162" width="150" height="46" rx="8" fill="#e6e6e6" stroke="#666" stroke-width="3"/>
+  <text x="410" y="191" font-size="20" font-family="Arial" text-anchor="middle" fill="#333">MicroUSB</text>
+  <circle cx="670" cy="390" r="10" fill="#145096"/><text x="510" y="398" font-size="22" font-weight="bold" font-family="Arial">D5 / GPIO14</text>
+  <circle cx="670" cy="530" r="10" fill="#145096"/><text x="510" y="538" font-size="22" font-weight="bold" font-family="Arial">D2 / GPIO4</text>
+  <circle cx="670" cy="670" r="10" fill="#145096"/><text x="510" y="678" font-size="22" font-weight="bold" font-family="Arial">3V</text>
+  <circle cx="670" cy="810" r="10" fill="#145096"/><text x="510" y="818" font-size="22" font-weight="bold" font-family="Arial">G / GND</text>
+  <text x="990" y="295" font-size="28" font-weight="bold" font-family="Arial">4-pin Push Button</text>
+  <rect x="950" y="310" width="210" height="110" rx="15" fill="#f5f5f5" stroke="#505050" stroke-width="4"/>
+  <rect x="1015" y="335" width="80" height="60" fill="#ddd" stroke="#505050" stroke-width="3"/>
+  <text x="972" y="450" font-size="20" font-family="Arial" fill="#555">Connected between D5 and GND</text>
+  <text x="972" y="475" font-size="20" font-family="Arial" fill="#555">Firmware uses INPUT_PULLUP</text>
+  <text x="1003" y="592" font-size="28" font-weight="bold" font-family="Arial">WS2812 RGB LED</text>
+  <rect x="955" y="610" width="260" height="170" rx="18" fill="#fafafa" stroke="#505050" stroke-width="4"/>
+  <circle cx="1085" cy="688" r="40" fill="#d2ffd2" stroke="#327832" stroke-width="3"/>
+  <text x="879" y="638" font-size="22" font-weight="bold" font-family="Arial">DIN / IN</text>
+  <text x="899" y="693" font-size="22" font-weight="bold" font-family="Arial" fill="#b42828">VCC / +</text>
+  <text x="897" y="748" font-size="22" font-weight="bold" font-family="Arial">GND / -</text>
+  <polyline points="670,390 790,390 790,345 950,345" fill="none" stroke="#2864c8" stroke-width="5"/>
+  <text x="720" y="265" font-size="20" font-family="Arial" fill="#2864c8">Button signal</text>
+  <polyline points="1160,395 1320,395 1320,810 670,810" fill="none" stroke="#222" stroke-width="5"/>
+  <polyline points="670,530 760,530 760,645" fill="none" stroke="#d27814" stroke-width="5"/>
+  <polyline points="760,645 780,663 800,627 820,663 840,627 860,663 880,627 900,645" fill="none" stroke="#785014" stroke-width="5"/>
+  <text x="770" y="590" font-size="20" font-family="Arial" fill="#785014">220Ω / 330Ω</text>
+  <text x="770" y="615" font-size="20" font-family="Arial" fill="#785014">resistor</text>
+  <line x1="900" y1="645" x2="955" y2="645" stroke="#d27814" stroke-width="5"/>
+  <polyline points="670,670 800,670 800,700 955,700" fill="none" stroke="#dc1e28" stroke-width="5"/>
+  <text x="705" y="525" font-size="20" font-family="Arial" fill="#dc1e28">3V power</text>
+  <polyline points="670,810 840,810 840,755 955,755" fill="none" stroke="#222" stroke-width="5"/>
+  <rect x="80" y="910" width="1440" height="145" rx="20" fill="#fff8e6" stroke="#c8a046" stroke-width="3"/>
+  <text x="105" y="948" font-size="18" font-family="Arial" fill="#40321e">• Important: The WS2812 data wire must go to DIN / IN, not DOUT / OUT.</text>
+  <text x="105" y="976" font-size="18" font-family="Arial" fill="#40321e">• Button is connected between D5 and GND. Code uses INPUT_PULLUP, so pressed = LOW.</text>
+  <text x="105" y="1004" font-size="18" font-family="Arial" fill="#40321e">• Power the NodeMCU via MicroUSB during programming. For this single LED test, WS2812 VCC is connected to 3V.</text>
+  <text x="105" y="1032" font-size="18" font-family="Arial" fill="#40321e">• Optional later: place a 100 µF capacitor between WS2812 VCC and GND for power stabilization.</text>
+  <text x="1180" y="1015" font-size="18" font-family="Arial" fill="#777">File: docs/images/esp12e_wiring_diagram.png</text>
+</svg>
